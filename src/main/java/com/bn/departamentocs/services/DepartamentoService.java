@@ -20,7 +20,7 @@ public class DepartamentoService {
         return departamentoRepository.findAll();
     }
 
-    public DepartamentoModel buscarPorId(Long id) {
+    public DepartamentoModel procurarPorId(Long id) {
         return departamentoRepository.findById(id).get();
     }
 
